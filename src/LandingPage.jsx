@@ -85,15 +85,34 @@ const LandingPage = () => {
           ></div>
         ))}
       </div>
+       <video 
+          autoPlay 
+          loop 
+          muted 
+          playsInline 
+          className="absolute inset-0 w-full h-full object-cover z-0"
+        >
+          {/* A clean, modern animation with purple and pink tones */}
+          <source 
+            src="./public/Laundry.mp4" 
+            type="video/mp4" 
+          />
+          {/* Fallback image if video fails to load */}
+          <img 
+            src="https://images.unsplash.com/photo-1596706915102-12467d5594b2" 
+            alt="Laundry Pro Hero Image" 
+            className="w-full h-full object-cover" 
+          />
+        </video>
       {/* Decorative Right-side Background Image */}
-<div className="absolute right-0 top-0 h-full w-1/2 max-w-md opacity-20 md:opacity-30 pointer-events-none z-0">
+{/* <div className="absolute right-0 top-0 h-full w-1/2 max-w-md opacity-20 md:opacity-30 pointer-events-none z-0">
   <img 
     src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=600&q=80" // Use your own laundry/cleaning themed image
     
     alt="Laundry Illustration" 
     className="hidden md:block absolute right-0 left-8 top-0 h-full w-1/8 object-cover opacity-100 pointer-events-none"
   />
-</div>
+</div> */}
 
       <div className="relative z-10 text-center px-6 w-full">
         <h1 className="text-6xl md:text-8xl font-black mb-8 leading-tight ">
@@ -173,7 +192,9 @@ const LandingPage = () => {
         </div>
       </div>
     </section>
+    
   );
+  
 
   const Services = () => (
     <section id="services" className="py-20 bg-gradient-to-b from-gray-50 to-white relative overflow-hidden">
